@@ -20,3 +20,10 @@ I implemented the System containing a responsive Frame that adjusts the position
 
 ![first result](./pics/1/result.gif)
 
+## Step 2
+### 02/08/2021
+
+I reduced the size, added formations, a ball tracker and changed the seeking behaviour to aim at a target position before changing direction again. 
+Eventhough the target position selection is random, through varying max speed accelerations and target locations it feels very dynamic and organic, like in a real team sport.
+
+![first result](./pics/2/result.gif)
