@@ -27,3 +27,12 @@ I reduced the size, added formations, a ball tracker and changed the seeking beh
 Eventhough the target position selection is random, through varying max speed accelerations and target locations it feels very dynamic and organic, like in a real team sport.
 
 ![first result](./pics/2/result.gif)
+
+
+## Step 3
+### 13/08/2021
+
+I optimized the locomotion dynamics, to avoid looping behavior. I added a basic form of cohesion. Offensive players now pass the ball to their closest team mate and defenders try to chase the ball-carrier. 
+Fonts are just temporarly displaying some parameters.
+
+![first result](./pics/3/result.gif)
