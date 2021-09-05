@@ -36,3 +36,13 @@ I optimized the locomotion dynamics, to avoid looping behavior. I added a basic 
 Fonts are just temporarly displaying some parameters.
 
 ![first result](./pics/3/result.gif)
+
+
+## Step 4
+### 05/09/2021
+
+I reworked the core movement loop. It is a combination of a per frame steering behavior and a target following system.
+The seeking behavior, given by the combined intrinsic forces is shown by a rectangular box connected to the player. Targets are currently displayed by gray dots and connection lines. The idea was to create a more fluid and rhytmical movement pattern, where players only move to new spaces on certain conditions. Defensive Players also approach the ball carrier.
+I then implemented a raycaster and with that implemented a Space Scanner and tracer, here shown by the yellow polygonal contour sorrounding the ball carrier, which approximates the space between the closest opponents and the field.
+
+![first result](./pics/4/result.gif)
