@@ -46,3 +46,10 @@ The seeking behavior, given by the combined intrinsic forces is shown by a recta
 I then implemented a raycaster and with that implemented a Space Scanner and tracer, here shown by the yellow polygonal contour sorrounding the ball carrier, which approximates the space between the closest opponents and the field.
 
 ![first result](./pics/4/result.gif)
+
+## Step 5
+### 08/09/2021
+
+I added a line of sight checker and with that implemented a ruleset for passing. Offensive Players also choose the target space by forming triangles with their team mates. I display the space around the ball carry aswell as triangle pivots that can be potentially be formed between him and nearby team mates. 
+
+![first result](./pics/5/result.gif)
