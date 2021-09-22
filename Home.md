@@ -53,3 +53,11 @@ I then implemented a raycaster and with that implemented a Space Scanner and tra
 I added a line of sight checker and with that implemented a ruleset for passing. Offensive Players also choose the target space by forming triangles with their team mates. I display the space around the ball carry aswell as triangle pivots that can be potentially be formed between him and nearby team mates. 
 
 ![first result](./pics/5/result.gif)
+
+
+## Step 6
+### 22/09/2021
+
+After a break I picked the project up again and implemented the aesthetics layer as fragment shader. Currently it evaluates two SDFs that extract position values from a Frame Buffer and a simple step function to show the ball's position. The end goal is to visualize with a combination of two SDFs, one for each team, the dynamics of the tactic while producing visual interest and a focal point through the position of the ball.
+
+![first result](./pics/6/result.gif)
