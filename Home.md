@@ -61,3 +61,13 @@ I added a line of sight checker and with that implemented a ruleset for passing.
 After a break I picked the project up again and implemented the aesthetics layer as fragment shader. Currently it evaluates two SDFs that extract position values from a Frame Buffer and a simple step function to show the ball's position. The end goal is to visualize with a combination of two SDFs, one for each team, the dynamics of the tactic while producing visual interest and a focal point through the position of the ball.
 
 ![first result](./pics/6/result.gif)
+
+## Step 7
+### 26/09/2021
+
+After simplifying the movement algorithm I could solve many problems and make the ruleset more comprehensible. This also helped to developed a new version for the "KeepCohesion()" algorithm. With just a few position targeting rules it was possible to define parameters to change the behavior interactively. I developed a a parameter interface to change the: Pass Rate, Pass Range, Fluidity, Responsiveness and Pressure range of the offensive players resulting in different bahaviors. This is the final step in the system development.
+
+![first result](./pics/7/result1.gif)
+![first result](./pics/7/result2.gif)
+![first result](./pics/7/result3.gif)
+![first result](./pics/7/result4.gif)
