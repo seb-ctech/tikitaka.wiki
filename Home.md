@@ -71,3 +71,17 @@ After simplifying the movement algorithm I could solve many problems and make th
 ![first result](./pics/7/result2.gif)
 ![first result](./pics/7/result3.gif)
 ![first result](./pics/7/result4.gif)
+
+
+## Step 8
+### 27/09/2021
+
+Finally I created a fragment shader which uses SDFs and the Ball position to evaluate the two opposing groups. The goal was to find surprising synergies on the intersection of the SDFs. This expresses the essence of Tikitaka aesthetically. Additionally I parametrized two shaping functions from the SDFs, that can be changed interactively creating a vast design range, which does not lose the core behavior.
+
+![first result](./pics/8/result1.gif)
+![first result](./pics/8/result2.gif)
+![first result](./pics/8/result3.gif)
+![first result](./pics/8/result4.gif)
+![first result](./pics/8/result5.gif)
+
+This is where the development stops
